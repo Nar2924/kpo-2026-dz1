@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "VyshBuild.Store/1.0.0": {
+        "dependencies": {
+          "VyshBuild.Contracts": "1.0.0"
+        },
+        "runtime": {
+          "VyshBuild.Store.dll": {}
+        }
+      },
+      "VyshBuild.Contracts/1.0.0": {
+        "runtime": {
+          "VyshBuild.Contracts.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "VyshBuild.Store/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "VyshBuild.Contracts/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
