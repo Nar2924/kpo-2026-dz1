@@ -1,0 +1,11 @@
+/Users/nar/RiderProjects/KPO_HW_3/src/VyshBuild.Contracts/bin/Debug/net10.0/VyshBuild.Contracts.deps.json
+/Users/nar/RiderProjects/KPO_HW_3/src/VyshBuild.Contracts/bin/Debug/net10.0/VyshBuild.Contracts.dll
+/Users/nar/RiderProjects/KPO_HW_3/src/VyshBuild.Contracts/bin/Debug/net10.0/VyshBuild.Contracts.pdb
+/Users/nar/RiderProjects/KPO_HW_3/src/VyshBuild.Contracts/obj/Debug/net10.0/VyshBuild.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+/Users/nar/RiderProjects/KPO_HW_3/src/VyshBuild.Contracts/obj/Debug/net10.0/VyshBuild.Contracts.AssemblyInfoInputs.cache
+/Users/nar/RiderProjects/KPO_HW_3/src/VyshBuild.Contracts/obj/Debug/net10.0/VyshBuild.Contracts.AssemblyInfo.cs
+/Users/nar/RiderProjects/KPO_HW_3/src/VyshBuild.Contracts/obj/Debug/net10.0/VyshBuild.Contracts.csproj.CoreCompileInputs.cache
+/Users/nar/RiderProjects/KPO_HW_3/src/VyshBuild.Contracts/obj/Debug/net10.0/VyshBuild.Contracts.dll
+/Users/nar/RiderProjects/KPO_HW_3/src/VyshBuild.Contracts/obj/Debug/net10.0/refint/VyshBuild.Contracts.dll
+/Users/nar/RiderProjects/KPO_HW_3/src/VyshBuild.Contracts/obj/Debug/net10.0/VyshBuild.Contracts.pdb
+/Users/nar/RiderProjects/KPO_HW_3/src/VyshBuild.Contracts/obj/Debug/net10.0/ref/VyshBuild.Contracts.dll

@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "EjFxynyD8rc=",
+  "success": true,
+  "projectFilePath": "/Users/nar/RiderProjects/ВышКат/HW3/src/VyshBuild.Gateway/VyshBuild.Gateway.csproj",
+  "expectedPackageFiles": [
+    "/Users/nar/.nuget/packages/microsoft.aspnetcore.openapi/10.0.12/microsoft.aspnetcore.openapi.10.0.12.nupkg.sha512",
+    "/Users/nar/.nuget/packages/microsoft.openapi/2.12.0/microsoft.openapi.2.12.0.nupkg.sha512",
+    "/Users/nar/.nuget/packages/swashbuckle.aspnetcore.swaggerui/10.3.1/swashbuckle.aspnetcore.swaggerui.10.3.1.nupkg.sha512"
+  ],
+  "logs": []
+}
