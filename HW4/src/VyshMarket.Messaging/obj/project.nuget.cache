@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "yy6o/ScCBxs=",
+  "success": true,
+  "projectFilePath": "/Users/nar/RiderProjects/ВышКат/HW4/src/VyshMarket.Messaging/VyshMarket.Messaging.csproj",
+  "expectedPackageFiles": [
+    "/Users/nar/.nuget/packages/microsoft.entityframeworkcore/10.0.4/microsoft.entityframeworkcore.10.0.4.nupkg.sha512",
+    "/Users/nar/.nuget/packages/microsoft.entityframeworkcore.abstractions/10.0.4/microsoft.entityframeworkcore.abstractions.10.0.4.nupkg.sha512",
+    "/Users/nar/.nuget/packages/microsoft.entityframeworkcore.analyzers/10.0.4/microsoft.entityframeworkcore.analyzers.10.0.4.nupkg.sha512",
+    "/Users/nar/.nuget/packages/microsoft.entityframeworkcore.relational/10.0.4/microsoft.entityframeworkcore.relational.10.0.4.nupkg.sha512",
+    "/Users/nar/.nuget/packages/rabbitmq.client/7.1.2/rabbitmq.client.7.1.2.nupkg.sha512"
+  ],
+  "logs": []
+}

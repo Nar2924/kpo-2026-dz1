@@ -1,0 +1,79 @@
+services:
+  gateway:
+    build:
+      context: .
+      dockerfile: src/VyshMarket.Gateway/Dockerfile
+    environment:
+      ASPNETCORE_URLS: http://+:8080
+    ports:
+      - "127.0.0.1:${VYSHMARKET_PORT:-8080}:8080"
+    depends_on:
+      orders:
+        condition: service_started
+      payments:
+        condition: service_started
+
+  orders:
+    build:
+      context: .
+      dockerfile: src/VyshMarket.Orders/Dockerfile
+    environment:
+      ASPNETCORE_URLS: http://+:8080
+      ConnectionStrings__Database: "Host=postgres;Database=orders_db;Username=orders;Password=orders-local;Timeout=5;Command Timeout=10"
+      RabbitMq__Url: "amqp://market:market-local@rabbitmq:5672/%2F"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_started
+    restart: on-failure
+
+  payments:
+    build:
+      context: .
+      dockerfile: src/VyshMarket.Payments/Dockerfile
+    environment:
+      ASPNETCORE_URLS: http://+:8080
+      ConnectionStrings__Database: "Host=postgres;Database=payments_db;Username=payments;Password=payments-local;Timeout=5;Command Timeout=10"
+      RabbitMq__Url: "amqp://market:market-local@rabbitmq:5672/%2F"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_started
+    restart: on-failure
+
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: market-admin-local
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+      - ./postgres/01-databases.sql:/docker-entrypoint-initdb.d/01-databases.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U postgres -d postgres"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  rabbitmq:
+    image: rabbitmq:4-management
+    hostname: rabbitmq
+    environment:
+      RABBITMQ_NODENAME: rabbit@rabbitmq
+      RABBITMQ_DEFAULT_USER: market
+      RABBITMQ_DEFAULT_PASS: market-local
+    ports:
+      - "127.0.0.1:${VYSHMARKET_RABBIT_PORT:-15672}:15672"
+    volumes:
+      - rabbitmq-data:/var/lib/rabbitmq
+    healthcheck:
+      test: ["CMD", "rabbitmq-diagnostics", "-q", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+
+volumes:
+  postgres-data:
+  rabbitmq-data:
