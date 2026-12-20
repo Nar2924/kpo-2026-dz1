@@ -1,0 +1,10 @@
+CREATE ROLE orders LOGIN PASSWORD 'orders-local';
+CREATE ROLE payments LOGIN PASSWORD 'payments-local';
+
+CREATE DATABASE orders_db OWNER orders;
+CREATE DATABASE payments_db OWNER payments;
+
+REVOKE CONNECT ON DATABASE orders_db FROM PUBLIC;
+REVOKE CONNECT ON DATABASE payments_db FROM PUBLIC;
+GRANT CONNECT ON DATABASE orders_db TO orders;
+GRANT CONNECT ON DATABASE payments_db TO payments;

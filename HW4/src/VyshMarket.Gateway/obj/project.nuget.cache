@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "VIQtPxBLEl4=",
+  "success": true,
+  "projectFilePath": "/Users/nar/RiderProjects/ВышКат/HW4/src/VyshMarket.Gateway/VyshMarket.Gateway.csproj",
+  "expectedPackageFiles": [
+    "/Users/nar/.nuget/packages/swashbuckle.aspnetcore.swaggerui/10.3.1/swashbuckle.aspnetcore.swaggerui.10.3.1.nupkg.sha512",
+    "/Users/nar/.nuget/packages/system.io.hashing/8.0.0/system.io.hashing.8.0.0.nupkg.sha512",
+    "/Users/nar/.nuget/packages/yarp.reverseproxy/2.3.0/yarp.reverseproxy.2.3.0.nupkg.sha512"
+  ],
+  "logs": []
+}
